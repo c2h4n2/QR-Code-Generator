@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free QR Code Generator - URL, WiFi, vCard, WhatsApp, Bulk QR Codes</title>
+  <meta name="description" content="Create free QR codes for URLs, Wi-Fi, vCards, WhatsApp, email, SMS, phone, location, calendar events and bulk CSV. Customize colors, logos, frames and download PNG, SVG or print-ready PDF." />
+  <meta name="keywords" content="QR code generator, free QR code, WiFi QR code, WhatsApp QR code, vCard QR code, bulk QR code generator, QR maker" />
+  <link rel="canonical" href="index.html" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">QRLaunch</a>
+      <nav>
+        <a href="index.html">Generator</a>
+        <a href="templates.html">Templates</a>
+        <a href="dynamic.html">Dynamic QR</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Free online QR tools</p>
+          <h1>Free QR Code Generator</h1>
+          <p class="lead">Create QR codes for links, Wi-Fi, WhatsApp, vCards, email, SMS, phone, location and calendar events. Customize the design and download PNG, SVG or PDF.</p>
+          <div class="badges"><span>No signup</span><span>Logo upload</span><span>Bulk CSV</span><span>SEO-ready</span></div>
+        </div>
+        <div class="ad-box">Ad Space<br><small>728×90 / Responsive</small></div>
+      </div>
+    </section>
+
+    <section class="container tool-card" id="generator">
+      <div class="form-panel">
+        <h2>Create your QR code</h2>
+        <label for="type">QR code type</label>
+        <select id="type">
+          <option value="url">Website URL</option>
+          <option value="text">Plain Text</option>
+          <option value="email">Email</option>
+          <option value="phone">Phone Number</option>
+          <option value="sms">SMS</option>
+          <option value="whatsapp">WhatsApp</option>
+          <option value="wifi">Wi-Fi</option>
+          <option value="vcard">vCard / Contact</option>
+          <option value="location">Location</option>
+          <option value="calendar">Calendar Event</option>
+        </select>
+
+        <div id="dynamic-fields"></div>
+
+        <h3>Customize design</h3>
+        <div class="options-grid three">
+          <div><label for="size">Size</label><select id="size"><option value="256">256 × 256</option><option value="512" selected>512 × 512</option><option value="1024">1024 × 1024</option></select></div>
+          <div><label for="color">QR color</label><input id="color" type="color" value="#111827" /></div>
+          <div><label for="bgColor">Background</label><input id="bgColor" type="color" value="#ffffff" /></div>
+          <div><label for="margin">Margin</label><select id="margin"><option value="1">Small</option><option value="2" selected>Medium</option><option value="4">Large</option></select></div>
+          <div><label for="errorLevel">Error correction</label><select id="errorLevel"><option value="L">Low</option><option value="M">Medium</option><option value="Q">Quartile</option><option value="H" selected>High, best for logo</option></select></div>
+          <div><label for="frameStyle">Frame</label><select id="frameStyle"><option value="none">No frame</option><option value="scan">Scan Me</option><option value="menu">View Menu</option><option value="contact">Save Contact</option></select></div>
+        </div>
+        <label for="logoInput">Logo upload, optional</label>
+        <input id="logoInput" type="file" accept="image/*" />
+        <label><input id="transparentBg" type="checkbox" /> Transparent PNG background</label>
+
+        <button id="generateBtn">Generate QR Code</button>
+        <p class="hint">Static QR generation happens in your browser. For real scan analytics and editable links, use a backend redirect system.</p>
+      </div>
+
+      <div class="result-panel">
+        <div class="qr-preview" id="qrPreview"><p>Your QR code will appear here.</p></div>
+        <div class="download-row">
+          <a id="downloadPngBtn" class="download disabled" download="qr-code.png">PNG</a>
+          <a id="downloadSvgBtn" class="download disabled" download="qr-code.svg">SVG</a>
+          <a id="downloadPdfBtn" class="download disabled" download="qr-code.pdf">PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container tool-card bulk-card">
+      <div class="form-panel">
+        <h2>Bulk QR generator</h2>
+        <p>Paste one item per line or upload a CSV with a <strong>value</strong> column. Download all generated QR codes as a ZIP.</p>
+        <textarea id="bulkText" placeholder="https://example.com\nhttps://example.com/menu\nHello world"></textarea>
+        <input id="csvInput" type="file" accept=".csv,text/csv" />
+        <button id="bulkBtn">Generate Bulk ZIP</button>
+      </div>
+      <div class="result-panel"><div id="bulkResult" class="mini-list">Bulk results will appear here.</div></div>
+    </section>
+
+    <section class="container feature-grid">
+      <article><h3>Dynamic QR ready</h3><p>Includes a dynamic QR page concept for editable links, expiry, passwords and analytics. Real dynamic tracking requires server hosting.</p></article>
+      <article><h3>Templates</h3><p>Business card, restaurant menu, flyer, event and packaging ideas help build search-friendly pages.</p></article>
+      <article><h3>Monetization</h3><p>Responsive ad placeholders are included in high-visibility locations for AdSense-style ads.</p></article>
+      <article><h3>Trust pages</h3><p>Privacy, terms, FAQ and safety content improve user confidence and ad-network readiness.</p></article>
+    </section>
+
+    <section class="container content-grid">
+      <article>
+        <h2>Popular QR code generators</h2>
+        <ul class="link-list">
+          <li><a href="wifi-qr-code-generator.html">Wi-Fi QR Code Generator</a></li>
+          <li><a href="vcard-qr-code-generator.html">vCard QR Code Generator</a></li>
+          <li><a href="whatsapp-qr-code-generator.html">WhatsApp QR Code Generator</a></li>
+          <li><a href="qr-code-for-menu.html">QR Code for Restaurant Menu</a></li>
+        </ul>
+      </article>
+      <aside class="ad-box tall">Ad Space<br><small>300×600</small></aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <p>© 2026 QRLaunch. Free QR code tools.</p>
+      <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
